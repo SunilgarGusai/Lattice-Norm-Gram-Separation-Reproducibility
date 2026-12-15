@@ -3,8 +3,9 @@
   "data/arithmetic_results.json": "76d06d957a0a69f4062e176c510728b500ffb85dda999d7fdf441ee7996ea746",
   "data/reference_theta.json": "868059b20c7bd4b6d5a79d9f17fbde0878d5cbf50ace1f58b8989fe0390c4bbc",
   "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
-  "README.md": "73ef688ca49152a67077f40c9fc688204688f69b26c3d3ce5798196aa0f4f81c",
+  "README.md": "e35d98cc62d13461e9c66ee45e83bf93d6faec95f35c64bd277bb451b6f11ebc",
   "reproduce.py": "0f0ca7efa729d0d7cd14ca42b9d0e0196ff0399cb1cab16ce7c3b70370e91dc4",
+  "reproducibility/exact-mathematical-checks.zip": "a4c868e0144a2503946d7b79f9a89482b662d83654404eb5678dee49bf5b113d",
   "requirements.txt": "92b624b3acd276481f084c401d2515225422ef0e9fa5488de7e58530483a1997",
   "verify_arithmetic.py": "8048f2262d8b682a1bbe817240803c2da3cb9a478d8c18d0f2b611070ddf54fc"
 }
